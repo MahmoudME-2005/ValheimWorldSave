@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Except the world's directory and the .gitignore file itself
+!.gitignore
+!MyWorld/
+!MyWorld/**
+
+# Ignore the player specific files in the world's directory
+MyWorld/cacheMinimap*
